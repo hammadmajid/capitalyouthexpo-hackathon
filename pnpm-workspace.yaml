@@ -46,7 +46,7 @@ catalog:
   tailwindcss: 3.4.17
   testcontainers: ^12.2.2
   turbo: ^2.11.13
-  typescript: 5.9.3
+  typescript: 6.0.3
   typescript-eslint: ^8.73.0
   uuid: ^13.0.0
   vitest: ^3.2.4
