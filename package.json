@@ -30,7 +30,7 @@
     "husky": "catalog:",
     "lint-staged": "catalog:",
     "prettier": "catalog:",
-    "tailwind-csstree": "0.4.2",
+    "tailwind-csstree": "0.4.3",
     "turbo": "catalog:",
     "typescript": "catalog:",
     "typescript-eslint": "catalog:",
