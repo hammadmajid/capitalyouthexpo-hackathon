@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "catalog:",
-    "@aws-sdk/s3-request-presigner": "3.1173.0",
+    "@aws-sdk/s3-request-presigner": "3.1186.0",
     "@hsm/contracts": "workspace:*",
     "@hsm/db": "workspace:*",
     "drizzle-orm": "catalog:",
