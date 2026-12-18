@@ -15,14 +15,14 @@
     "coverage:unit": "vitest run --config vitest.aggregate.config.ts"
   },
   "dependencies": {
-    "@react-email/render": "2.3.1",
+    "@react-email/render": "2.3.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@hsm/config": "workspace:*",
-    "@types/react": "^19.2.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.0"
   }
 }
